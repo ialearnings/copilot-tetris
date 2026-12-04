@@ -19,6 +19,16 @@ body {
   position: relative;
 }
 
+.game-title {
+  margin-bottom: 16px;
+  color: #7aa2f7;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
 .game-container {
   display: flex;
   gap: 20px;
